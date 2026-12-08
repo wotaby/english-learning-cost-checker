@@ -1,0 +1,14 @@
+*{box-sizing:border-box}
+body{font-family:system-ui,-apple-system,"Hiragino Sans","Noto Sans JP",sans-serif;margin:0;padding:12px;background:#f6f7fb;color:#1b2540;line-height:1.6}
+header,main,footer{max-width:720px;margin:0 auto}
+h1{font-size:1.25rem}h2{font-size:1.05rem;border-left:4px solid #2a4d9b;padding-left:8px}h3{font-size:.95rem}
+section{background:#fff;border-radius:10px;padding:12px;margin:12px 0;box-shadow:0 1px 3px rgba(0,0,0,.08)}
+label{display:block;margin:8px 0;font-size:.9rem}
+input,select{width:100%;padding:8px;font-size:1rem;border:1px solid #c5cbe0;border-radius:6px}
+input[type=checkbox]{width:auto}
+.badge{display:inline-block;background:#fff3cd;color:#7a5b00;font-size:.75rem;padding:2px 8px;border-radius:10px}
+table{width:100%;border-collapse:collapse;font-size:.85rem}th,td{border-bottom:1px solid #e1e5f0;padding:6px;text-align:left}
+tr.best{background:#e6f6ea;font-weight:bold}
+.warn{color:#b00020;font-weight:bold}.ok{color:#1b6e2f}
+pre{white-space:pre-wrap;background:#f0f2f8;padding:8px;border-radius:6px;font-size:.8rem}
+button{padding:10px 14px;font-size:1rem;border:0;border-radius:6px;background:#2a4d9b;color:#fff}

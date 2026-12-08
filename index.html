@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>英語学習コスト＆自動更新トラップ防衛チェッカー</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><h1>英語学習 実質1時間単価＆トラップ防衛チェッカー</h1>
+<p class="badge">参考目安（2026年12月時点）— 全項目は手入力で上書きできます</p></header>
+<main>
+<section><h2>1. 期間・学習時間</h2>
+<label>プリセット（コーチング）<select id="preset"><option value="">手入力</option><option value="progrit3">PROGRIT 3ヶ月 632,500円・36回8.5%（参考目安）</option></select></label>
+<label>学習期間（ヶ月 1〜12）<input id="months" type="number" min="1" max="12" value="3"></label>
+<label>月間学習時間（コーチング/独学用・h）<input id="monthlyHours" type="number" min="0" value="20"></label></section>
+
+<section><h2>2. ルート別費用</h2>
+<h3>A 英語コーチング <span class="badge">参考目安（2026年12月時点）</span></h3>
+<label>受講料＋入会金（円）<input id="aTotal" type="number" min="0" value="632500"></label>
+<label>頭金（円）<input id="aDown" type="number" min="0" value="0"></label>
+<label>分割回数（1=一括）<input id="aN" type="number" min="1" value="1"></label>
+<label>実質年率（%）<input id="aApr" type="number" min="0" step="0.1" value="8.5"></label>
+<label><input id="grant" type="checkbox"> 一般教育訓練給付金の対象（雇用保険要件を満たす）</label>
+<h3>B オンライン英会話 <span class="badge">参考目安（2026年12月時点）</span></h3>
+<label>月額料金（円）<input id="bFee" type="number" min="0" value="6980"></label>
+<label>月間の実受講回数<input id="bLessons" type="number" min="0" value="4"></label>
+<label>1回の時間（分）<input id="bMin" type="number" min="0" value="25"></label>
+<label>（比較）毎日プラン月額<input id="bDaily" type="number" min="0" value="6980"></label>
+<label>（比較）回数制プラン月額<input id="bPlanFee" type="number" min="0" value="4880"></label>
+<label>（比較）回数制の回数/月<input id="bPlanCount" type="number" min="1" value="8"></label>
+<h3>C 学習アプリ <span class="badge">参考目安（2026年12月時点）</span></h3>
+<label>月額（円）<input id="cFee" type="number" min="0" value="3278"></label>
+<label>1日の学習時間（分）<input id="cMin" type="number" min="0" value="30"></label>
+<h3>D 独学＋TOEIC受験 <span class="badge">参考目安（2026年12月時点）</span></h3>
+<label>参考書代（円）<input id="dBooks" type="number" min="0" value="7500"></label>
+<label>受験回数<input id="dExams" type="number" min="0" value="1"></label>
+<label>受験料/回（円）<input id="dExamFee" type="number" min="0" value="7810"></label>
+</section>
+
+<section><h2>3. 比較結果</h2><div id="result"></div><div id="ghost"></div></section>
+
+<section><h2>4. 無料体験・休会トラップ防衛チェックリスト</h2>
+<pre id="checklist"></pre><button id="copy" type="button">ワンクリックコピー</button></section>
+
+<section><h2>5. 特商法 中途解約上限シミュレーター</h2>
+<label>契約総額（円）<input id="xTotal" type="number" min="0" value="300000"></label>
+<label>契約期間（ヶ月）<input id="xMonths" type="number" min="0" value="3"></label>
+<label><input id="xStarted" type="checkbox" checked> 受講開始済み</label>
+<label>消化率（%）<input id="xRatio" type="number" min="0" max="100" value="40"></label>
+<label>契約書面受領からの日数（任意）<input id="xDays" type="number" min="0" value=""></label>
+<div id="cancel"></div>
+<p>困ったら <strong>消費者ホットライン 188</strong>（最寄りの消費生活センターにつながります）。</p></section>
+<input id="trial" type="hidden" value="">
+</main>
+<footer><p>免責: 料金・条件は2026年12月時点の参考目安です。実際の契約条件は各社公式でご確認ください。法的助言ではありません。</p>
+<button id="reset" type="button">入力をリセット</button></footer>
+<script src="app.js"></script>
+</body>
+</html>
